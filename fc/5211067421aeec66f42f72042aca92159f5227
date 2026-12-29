@@ -1,0 +1,27 @@
+test/python/compressed_sparse_attention/cutedsl/test_CSA_compressor.py
+  s_4d18c905ecebf6::t_393ce6d002934d 2641,2665-2667,2674-2675
+  s_4d18c905ecebf6::t_5f629e2230f725 2290,2529-2640,2642-2664,2668-2673,2676-2685
+python/cudnn/csa/compressor/api.py
+  s_4d18c905ecebf6::t_43be4f58658d56 93-94,254-257,360-373,447,693,727,740
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "fc5211067421aeec66f42f72042aca92159f5227",
+  "prompts": {},
+  "sessions": {
+    "s_4d18c905ecebf6": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "8fe81d2a-e865-4406-8700-c3b6a15b8771",
+        "model": "gemini-helium-xhigh"
+      },
+      "human_author": "Chenning-Tao <451966708@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_393ce6d002934d": 30,
+    "t_43be4f58658d56": 30,
+    "t_5f629e2230f725": 30
+  }
+}
