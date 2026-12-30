@@ -1,0 +1,27 @@
+python/cudnn/deepseek_sparse_attention/indexer_top_k/api.py
+  s_aa4d3b3150160a::t_1bcba7e7ea31d5 8-9,26-29,39-58,78,107-110,180-191,226-228,293-295,299-389,425-428,431-433,443,460,464,467-468,495-517,570-573,578-580,585-587,589-595
+  s_aa4d3b3150160a::t_f044f0533cc296 596-598,602-604,611,626,633
+test/python/deepseek_sparse_attention/cutedsl/test_DSA_indexer_top_k.py
+  s_aa4d3b3150160a::t_ee741ec9a0cbf5 1375-1598
+  s_aa4d3b3150160a::t_1cc2e2a4599cde 1599-1609
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d4614ad6c6b82b3df7b1deab32dd83b5507fcdaa",
+  "prompts": {},
+  "sessions": {
+    "s_aa4d3b3150160a": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "babc4499-94e2-433f-bb68-66bbc3689d1a",
+        "model": "gemini-helium-xhigh"
+      },
+      "human_author": "Chenning-Tao <451966708@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1bcba7e7ea31d5": 30,
+    "t_ee741ec9a0cbf5": 30
+  }
+}
