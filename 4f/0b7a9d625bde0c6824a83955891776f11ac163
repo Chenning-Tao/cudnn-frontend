@@ -1,0 +1,22 @@
+test/python/compressed_sparse_attention/cutedsl/test_CSA_compressor.py
+  s_d8069d414db268::t_83beaf6fd28fcd 2539,2564,2580,2586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4f0b7a9d625bde0c6824a83955891776f11ac163",
+  "prompts": {},
+  "sessions": {
+    "s_d8069d414db268": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "f228a1b2-2f65-4c09-b214-a35f2b7ef1fb",
+        "model": "gemini-helium-xhigh"
+      },
+      "human_author": "Chenning-Tao <451966708@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_83beaf6fd28fcd": 2
+  }
+}
