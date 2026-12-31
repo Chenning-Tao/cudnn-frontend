@@ -1,0 +1,22 @@
+docs/operations/sparse_attention/dsa.md
+  s_8267bfec53bf7d::t_b97e61700d4312 1179-1182,1191-1193,1196-1197,1199-1201,1211-1214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a5dace30648aaac9c98bc655ff292d916f441c52",
+  "prompts": {},
+  "sessions": {
+    "s_8267bfec53bf7d": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "234d4a6a-b3a7-4c45-bed8-d8ac760db387",
+        "model": "gemini-4-carbon-high"
+      },
+      "human_author": "Chenning-Tao <451966708@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b97e61700d4312": 2
+  }
+}
